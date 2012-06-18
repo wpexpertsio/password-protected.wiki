@@ -1,0 +1,24 @@
+## Action Hooks
+
+* password_protected_logout
+* password_protected_auth_cookie_malformed
+* password_protected_auth_cookie_expired
+* password_protected_auth_cookie_bad_hash
+* password_protected_login_head
+
+### Core WordPress actions also used in wp-login.php
+
+* login_enqueue_scripts (core action also used on wp-login.php)
+* login_footer (core action also used on wp-login.php)
+
+## Filter Hooks
+
+* password_protected_blog_id
+* password_protected_auth_cookie_expiration
+* password_protected_secure_password_protected_cookie
+* password_protected_wp_title
+* password_proteced_login_headerurl
+* password_protected_login_headertitle
+* password_protected_login_message
+* password_protected_login_errors
+* password_protected_login_messages

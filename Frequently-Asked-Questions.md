@@ -1,7 +1,7 @@
-## How can I change the Wordpress logo to a different image?
+### How can I change the Wordpress logo to a different image?
 Install and configure the [Login Logo](http://wordpress.org/extend/plugins/login-logo/) plugin by Mark Jaquith. This will change the logo on your password entry page AND also your admin login page.
 
-## How can I enable feeds while the site is password protected?
+### How can I enable feeds while the site is password protected?
 In the settings, check the 'Allow Feeds' checkbox.
 
 ## Can I prevent administrators having to enter password?

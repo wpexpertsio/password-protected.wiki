@@ -1,4 +1,4 @@
-## 1.3
+## 1.4
 * Add option to allow administrators to use the site without logging in.
 * Use DONOTCACHEPAGE to try to prevent some caching issues.
 * Updated login screen styling for WordPress 3.5 compatibility.

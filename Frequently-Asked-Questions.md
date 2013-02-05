@@ -4,19 +4,19 @@ Install and configure the [Login Logo](http://wordpress.org/extend/plugins/login
 ### How can I enable feeds while the site is password protected?
 In the settings, check the 'Allow Feeds' checkbox.
 
-## Can I prevent administrators having to enter password?
+### Can I prevent administrators having to enter password?
 In the settings, check the 'Allow Administrators' checkbox.
 
-## I cannot preview my changes in the Theme Customizer
+### I cannot preview my changes in the Theme Customizer
 You must be an administrator (have the manage_options capability) and in the Password Protected settings, check the 'Allow Administrators' checkbox.
 
-## How can I log out?
+### How can I log out?
 Just add a "password-protected=logout" query to your URL.
 eg. http://www.example.com/?password-protected=logout
 
-## Where can I report bugs and issues?
+### Where can I report bugs and issues?
 Please log issues and bugs on the plugin's [GitHub page](https://github.com/benhuson/password-protected/issues).
 You can also submit suggested enhancements if you like.
 
-## How can I contribute?
+### How can I contribute?
 If you can, please [fork the code](https://github.com/benhuson/password-protected) and submit a pull request via GitHub. If you're not comfortable using Git, then please just submit it to the issues link above.

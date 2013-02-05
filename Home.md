@@ -1,1 +1,2 @@
-[Documentation](wiki/Documentation)
+* [Changelog]
+* [Documentation](wiki/Documentation)

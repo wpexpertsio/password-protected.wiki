@@ -1,6 +1,6 @@
 Use this action to insert content above the login form.
 
-## Example
+### Example
 
 ```
 function my_password_protected_before_login_form() {

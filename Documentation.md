@@ -5,8 +5,8 @@
 * password_protected_auth_cookie_expired
 * password_protected_auth_cookie_bad_hash
 * password_protected_login_head
-* password_protected_before_login_form
-* password_protected_after_login_form
+* [password_protected_before_login_form](https://github.com/benhuson/password-protected/wiki/password_protected_before_login_form)
+* [password_protected_after_login_form](https://github.com/benhuson/password-protected/wiki/password_protected_after_login_form)
 
 ### Core WordPress actions also used in wp-login.php
 

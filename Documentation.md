@@ -20,6 +20,7 @@
 * password_protected_secure_password_protected_cookie
 * password_protected_wp_title
 * password_protected_process_login
+* password_protected_theme_file
 * password_proteced_login_headerurl
 * password_protected_login_headertitle
 * password_protected_login_message

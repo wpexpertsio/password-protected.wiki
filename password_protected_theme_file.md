@@ -6,7 +6,9 @@ Firstly, make a copy of the `/plugins/password-protected/theme/login.php` file i
 
 Then, in your theme's functions.php file add the following code which should return the path to the theme file you just created:
 
-`function my_password_protected_theme_file( $file ) {
+```
+function my_password_protected_theme_file( $file ) {
 	return get_stylesheet_directory() . '/password-protected-login.php';
 }
-add_filter( 'password_protected_theme_file', 'my_password_protected_theme_file' );`
+add_filter( 'password_protected_theme_file', 'my_password_protected_theme_file' );
+```

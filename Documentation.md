@@ -26,3 +26,5 @@
 * password_protected_login_message
 * password_protected_login_errors
 * password_protected_login_messages
+* password_protected_login_redirect
+* password_protected_login_redirect_url

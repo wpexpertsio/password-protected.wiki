@@ -1,6 +1,6 @@
 ## Shortcode
 
-* password_protected_logout_link
+* [password_protected_logout_link](https://github.com/benhuson/password-protected/wiki/password_protected_logout_link-Shortcode)
 
 ## Action Hooks
 

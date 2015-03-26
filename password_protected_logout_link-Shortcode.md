@@ -18,7 +18,10 @@ You can either wrap some text in the short code which will make the text into th
 [password_protected_logout_link text="Log me out" /]
 ```
 
+## Logout Redirect
+
+Specify a different URL to redirect to after logout.
+
 ```
 [password_protected_logout_link redirect_to="https://github.com/benhuson" /]
 ```
-[Logout](https://github.com/benhuson)

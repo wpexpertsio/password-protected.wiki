@@ -1,3 +1,7 @@
+## Shortcode
+
+* password_protected_logout_link
+
 ## Action Hooks
 
 * password_protected_logout
@@ -27,5 +31,6 @@
 * password_protected_login_redirect_url
 * password_protected_process_login
 * password_protected_secure_password_protected_cookie
+* password_protected_stylesheet_file
 * [password_protected_theme_file](https://github.com/benhuson/password-protected/wiki/password_protected_theme_file)
 * password_protected_wp_title

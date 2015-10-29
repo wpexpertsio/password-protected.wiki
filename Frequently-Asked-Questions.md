@@ -14,7 +14,7 @@ You must be an administrator (have the manage_options capability) and in the Pas
 Just add a "password-protected=logout" query to your URL.
 eg. http://www.example.com/?password-protected=logout
 
-### How can I redirect to a different domain name when logging out? =
+### How can I redirect to a different domain name when logging out?
 If passing a redirect URL using 'redirect_to' when logging out you need you may need to use the [allowed domain names](https://codex.wordpress.org/Plugin_API/Filter_Reference/allowed_redirect_hosts) filter to allow redirecting to an external domain.
 
 ### Where can I report bugs and issues?

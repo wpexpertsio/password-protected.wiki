@@ -21,16 +21,20 @@
 
 * [password_protected_auth_cookie_expiration](https://github.com/benhuson/password-protected/wiki/password_protected_auth_cookie_expiration)
 * password_protected_blog_id
+* password_protected_cookie_name
 * password_protected_is_active
-* password_protected_login_headerurl
-* password_protected_login_headertitle
-* password_protected_login_message
 * password_protected_login_errors
+* password_protected_login_headertitle
+* password_protected_login_headerurl
+* password_protected_login_message
 * password_protected_login_messages
+* password_protected_login_password_title
 * password_protected_login_redirect
 * password_protected_login_redirect_url
+* password_protected_options_page_capability
 * password_protected_process_login
 * password_protected_secure_password_protected_cookie
+* password_protected_show_login
 * [password_protected_stylesheet_file](https://github.com/benhuson/password-protected/wiki/password_protected_stylesheet_file)
 * [password_protected_theme_file](https://github.com/benhuson/password-protected/wiki/password_protected_theme_file)
 * password_protected_wp_title
